@@ -14,5 +14,10 @@
     "@playwright/test": "^1.66.0",
     "@types/node": "^22.0.0",
     "typescript": "~5.9.0"
+  },
+  "author": "Leiver Palomeque",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lepalomeque/e2e-tests.git"
   }
 }
